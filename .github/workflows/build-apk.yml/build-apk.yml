@@ -42,3 +42,4 @@ jobs:
           name: NEWS-BANAVO-24-APK
           path: project/NEWS_BANAVO_24_Android/app/build/outputs/apk/debug/*.apk
           
+# Trigger APK build
